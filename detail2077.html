@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk 2077 | Detalhes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="detalhes.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">Jogos <span>SENAI</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="integrantes.html">Integrantes</a></li>
+                    <li>
+                        <a href="carrinho.html">Carrinho</a>
+                        <span id="cart-count" class="cart-badge" aria-label="Quantidade no carrinho"></span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <div class="detalhes-grid">
+            
+            <div class="col-esquerda">
+                <div class="media-container">
+                   <div class="video-wrapper">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/8X2kIfS6fb8?si=4z1J2xuLkNo8_k9y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+                    
+                    <div class="galeria">
+                        <img src="fotos 2077/1.jpg" alt="Screenshot 1" onclick="abrirModal(this.src)">
+                        <img src="fotos 2077/2.jpg" alt="Screenshot 2" onclick="abrirModal(this.src)">
+                        <img src="fotos 2077/3.jpg" alt="Screenshot 3" onclick="abrirModal(this.src)">
+                    </div>
+                </div>
+
+                <div class="review-section">
+                    <div class="pros-cons">
+                        <div class="card-ponto positivo">
+                            <h5>Pontos Positivos</h5>
+                            <ul>
+                                <li>Mundo aberto extremamente imersivo e detalhado</li>
+                                <li>História espetacular com personagens muito profundos.</li>
+                                <li>Total liberdade para escolher como jogar</li>
+                            </ul>
+                        </div>
+                        <div class="card-ponto negativo">
+                            <h5>Pontos Negativos</h5>
+                            <ul>
+                                <li>Temática pesada e adulta.</li>
+                                <li>Ainda exige um computador muito forte para jogar com os gráficos no máximo.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="publico-alvo">
+                        <h5>Público Alvo</h5>
+                        <p>Ideal para fãs de RPGs complexos de mundo aberto, amantes de ficção científica e da estética cyberpunk, e jogadores adultos que buscam histórias maduras e envolventes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-direita">
+                <div class="cartaz-info">
+                    <img src="fotos 2077/cartaz.webp" alt="Cartaz" class="cartaz-img">
+                    <div class="info-texto">
+                        <h2>Cyberpunk 2077</h2>
+                        <p class="tagline">Uma cidade distópica com tecnologia futuristica</p>
+                        <p>Gênero: Mundo Aberto, Ação, Aventura</p>
+                        <div class="compra-section">
+                            <p class="preco">R$ 299,99</p>
+                            <button class="add-to-cart-btn" onclick="addToCart('Cyberpunk 2077', 299.99)">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="meuModal" class="modal" onclick="fecharModal()">
+        <span class="fechar">&times;</span>
+        <img class="modal-conteudo" id="imgExpandida">
+    </div>
+
+    <script src="carrinho.js"></script>
+    <script>
+        function abrirModal(src) {
+            document.getElementById("meuModal").style.display = "flex";
+            document.getElementById("imgExpandida").src = src;
+        }
+
+        function fecharModal() {
+            document.getElementById("meuModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

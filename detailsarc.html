@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arc Raiders | Detalhes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="detalhes.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">Jogos <span>SENAI</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="integrantes.html">Integrantes</a></li>
+                    <li>
+                        <a href="carrinho.html">Carrinho</a>
+                        <span id="cart-count" class="cart-badge" aria-label="Quantidade no carrinho"></span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="detalhes-grid">
+            
+            <div class="col-esquerda">
+                <div class="media-container">
+                   <div class="video-wrapper">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/U0jK145mxec?si=fPkiO5O0oiSw0IXz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        Seu navegador não suporta a reprodução de vídeos.
+    </video>
+</div>
+                    
+                    <div class="galeria">
+                        <img src="fotos ARC/1.jpg" alt="Screenshot 1" onclick="abrirModal(this.src)">
+                        <img src="fotos ARC/2.jpg" alt="Screenshot 2" onclick="abrirModal(this.src)">
+                        <img src="fotos ARC/3.jpg" alt="Screenshot 3" onclick="abrirModal(this.src)">
+                    </div>
+                </div>
+
+                <div class="review-section">
+                    <div class="pros-cons">
+                        <div class="card-ponto positivo">
+                            <h5>Pontos Positivos</h5>
+                            <ul>
+                                <li>Visuais deslumbrantes em um mundo pós-apocalíptico.</li>
+                                <li>Mecânica de jogo cooperativo que gera momentos de muita adrenalina.</li>
+                                <li>Ótima mistura de combater robôs controlados pelo jogo e outros jogadores reais</li>
+                            </ul>
+                        </div>
+                        <div class="card-ponto negativo">
+                            <h5>Pontos Negativos</h5>
+                            <ul>
+                                <li>É muito punitivo: se você morrer na partida, perde os itens que pegou.</li>
+                                <li>Difícil de aproveitar jogando sozinho (depende de boa comunicação com a equipe).</li>                            
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="publico-alvo">
+                        <h5>Público Alvo</h5>
+                        <p>Feito sob medida para jogadores competitivos, grupos de amigos que buscam desafios táticos e fãs de jogos de tiro multiplayer focados em extração de recursos e alta adrenalina.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-direita">
+                <div class="cartaz-info">
+                    <img src="fotos ARC/cartaz.png" alt="Cartaz" class="cartaz-img">
+                    <div class="info-texto">
+                        <h2>Arc Raiders</h2>
+                        <p class="tagline">O medo tem um novo nome.</p>
+                        <p>Lançamento: 30 de Outubro de 2025</p>
+                        <p>Gênero: Aventura, Ação, Extração, Terceira Pessoa</p>
+                        <div class="compra-section">
+                            <p class="preco">R$ 249,99</p>
+                            <button class="add-to-cart-btn" onclick="addToCart('Arc Raiders', 249.99)">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="meuModal" class="modal" onclick="fecharModal()">
+        <span class="fechar">&times;</span>
+        <img class="modal-conteudo" id="imgExpandida">
+    </div>
+
+    <script src="carrinho.js"></script>
+
+    <script>
+        function abrirModal(src) {
+            document.getElementById("meuModal").style.display = "flex";
+            document.getElementById("imgExpandida").src = src;
+        }
+
+        function fecharModal() {
+            document.getElementById("meuModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css?family=Cardo:400i|Rubik:400,700&display=swap");
+:root{
+  --bg1:#000000;
+  --bg2:#0a0a0a;
+  --text:whitesmoke;
+  --muted:#cfcfcf;
+  --accent:#ffffff;
+  --accent-2:#635e5e;
+  --outline:#ffd700;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:linear-gradient(180deg,var(--bg1),var(--bg2));
+  color:var(--text);
+  font-family:"Rubik",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-2)}
+.navbar{backdrop-filter:saturate(1.1) blur(6px);background-color:#1f1f1f!important;border-bottom:1px solid rgba(255,255,255,.06)}
+h1{
+  font-weight:700;
+  letter-spacing:.5px;
+  color:var(--text);
+}
+.card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  box-shadow:0 1px 1px rgba(0,0,0,.1),0 2px 2px rgba(0,0,0,.1),0 4px 4px rgba(0,0,0,.1),0 8px 8px rgba(0,0,0,.1),0 16px 16px rgba(0,0,0,.1);
+  border-radius:14px;
+  transition:.25s transform ease,.25s box-shadow ease,.25s border-color ease;
+}
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 16px 40px rgba(0,0,0,.35);
+  border-color:rgba(255,255,255,.14);
+}
+.card-title{
+  color:var(--text);
+  font-weight:600;
+}
+.card-text{color:var(--muted)}
+.list-group-item{
+  background:transparent;
+  color:var(--text);
+  border-color:rgba(255,255,255,.06);
+}
+.list-group-item:hover{
+  background:rgba(255,255,255,.06);
+}
+.container{
+  animation:fadeIn .4s ease;
+}
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:none}
+}
+button, .btn, a.btn{
+  color:white;
+  background-color:black;
+  border:none;
+}
+button:hover, .btn:hover, a.btn:hover{
+  background-color:var(--accent-2);
+}
+button:focus, .btn:focus, a.btn:focus{
+  outline:1px dashed var(--outline);
+  outline-offset:3px;
+}
+@media (max-width:576px){
+  .container{padding-top:90px!important}
+}
+
+a.nav-brand {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 10px;
+}
+
+span {
+  color: #ff4757;
+}
+
+.navbar-nav .nav-link {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ff4757;
+}

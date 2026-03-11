@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Man 2 | Detalhes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="detalhes.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">Jogos <span>SENAI</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="integrantes.html">Integrantes</a></li>
+                    <li>
+                        <a href="carrinho.html">Carrinho</a>
+                        <span id="cart-count" class="cart-badge" aria-label="Quantidade no carrinho"></span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="detalhes-grid">
+            
+            <div class="col-esquerda">
+                <div class="media-container">
+                   <div class="video-wrapper">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/07bcyesxbrg?si=WAMszDsoH5YvIe7r" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+                    
+                    <div class="galeria">
+                        <img src="fotos SPIDER-MAN/1.jpg" alt="Screenshot 1" onclick="abrirModal(this.src)">
+                        <img src="fotos SPIDER-MAN/2.jpg" alt="Screenshot 2" onclick="abrirModal(this.src)">
+                        <img src="fotos SPIDER-MAN/3.jpg" alt="Screenshot 3" onclick="abrirModal(this.src)">
+                    </div>
+                </div>
+
+                <div class="review-section">
+                    <div class="pros-cons">
+                        <div class="card-ponto positivo">
+                            <h5>Pontos Positivos</h5>
+                            <ul>
+                                <li>A melhor mecânica de balançar com a teia já feita nos games.</li>
+                                <li>Transição instantânea entre jogar com Peter Parker e Miles Morales.</li>
+                                <li>Combate fluido e história grandiosa, digna de um filme da Marvel.</ul>li>
+                            </ul>
+                        </div>
+                        <div class="card-ponto negativo">
+                            <h5>Pontos Negativos</h5>
+                            <ul>
+                                <li>Algumas missões secundárias e atividades pelo mapa podem ficar repetitivas com o tempo.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="publico-alvo">
+                        <h5>Público Alvo</h5>
+                        <p>Altamente recomendado para fãs de super-heróis e do universo Marvel, jogadores que curtem jogos de ação e aventura em mundo aberto e qualquer um que queira uma experiência divertida e cinematográfica.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-direita">
+                <div class="cartaz-info">
+                    <img src="fotos SPIDER-MAN/cartaz.jpg" alt="Cartaz" class="cartaz-img">
+                    <div class="info-texto">
+                        <h2>Spider-Man 2</h2>
+                        <p class="tagline">Ajude peter e miles a combater os novos perigos da cidade</p>
+                        <p>Lançamento: 20 de Outubro de 2023</p>
+                        <p>Gênero: Aventura, Ação, Plataforma, Herói</p>
+                        <div class="compra-section">
+                            <p class="preco">R$ 349,99</p>
+                            <button class="add-to-cart-btn" onclick="addToCart('Spider-Man 2', 349.99)">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="meuModal" class="modal" onclick="fecharModal()">
+        <span class="fechar">&times;</span>
+        <img class="modal-conteudo" id="imgExpandida">
+    </div>
+
+    <script src="carrinho.js"></script>
+    <script>
+        function abrirModal(src) {
+            document.getElementById("meuModal").style.display = "flex";
+            document.getElementById("imgExpandida").src = src;
+        }
+
+        function fecharModal() {
+            document.getElementById("meuModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

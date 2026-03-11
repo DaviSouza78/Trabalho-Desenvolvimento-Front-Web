@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho de Compras</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">JOGOS <span>SENAI</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li>
+                        <a href="carrinho.html">Carrinho</a>
+                        <span id="cart-count" class="cart-badge" aria-label="Quantidade no carrinho"></span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <h3 class="section-title">Seu Carrinho</h3>
+        <div class="cart-container">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Preço</th>
+                        <th>Quantidade</th>
+                        <th>Total</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items">
+                </tbody>
+            </table>
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Total</span>
+                    <strong id="cart-total">R$ 0,00</strong>
+                </div>
+                <div class="summary-actions">
+                    <a class="btn" href="index.html">Continuar Comprando</a>
+                    <button class="btn btn-primary" id="checkout-btn">Finalizar Compra</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="carrinho.js"></script>
+</body>
+</html>
